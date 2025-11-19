@@ -7,7 +7,7 @@ export default function App() {
   const [error, setError] = useState(null);
 
   // Set your city & API key here
-  const CITY = "Bangalore";
+  const CITY = "Mumbai";
   const API_KEY = "9350dc7d529391321ffc26fd086ededc"; // Replace with your OpenWeatherMap API key
   const USE_DEMO_DATA = false; // Set to false when you have a valid API key
 
@@ -223,3 +223,4 @@ const styles = {
     fontWeight: "500",
   },
 };
+
